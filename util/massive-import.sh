@@ -1,8 +1,7 @@
 #!/bin/bash
 
-# import-users.sh
-# Uso:
-#   ./import-users.sh /ruta/al/users.csv
+#3 cambia el nombre de la tabla o conviertelo en parametro 
+#./massive-import.sh /tmp/users.csv
 
 if [ $# -ne 1 ]; then
   echo "Uso: $0 <archivo CSV>"
